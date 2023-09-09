@@ -1,1 +1,1 @@
-_You can find out about the *capabilities of our responsive bot* by clicking on the link_
+_You can find out about the *capabilities of our responsive bot* by clicking on the link ![https://github.com/Ha1oz/tg-bot-shelter]_
