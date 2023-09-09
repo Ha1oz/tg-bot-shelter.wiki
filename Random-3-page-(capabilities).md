@@ -1,0 +1,1 @@
+_You can find out about the *capabilities of our responsive bot* by clicking on the link_
