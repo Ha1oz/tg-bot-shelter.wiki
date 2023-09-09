@@ -21,7 +21,9 @@ _It is extended by the StartMessageHandler class. It has a check() method - chec
 
 _processes the returned message and returns a message with a shelter selection keyboard: for cats or dogs, respectively._
 
-_The TelegramBotUpdatesListener listener class processes the received telegram bot updates, passing them to the appropriate message chain and callback_
+_The TelegramBotUpdatesListener listener class processes the received telegram bot updates, passing them_ 
+
+_to the appropriate message chain and callback_
 
 _handlers and returns a number that determines which Telegram API updates were successfully processed._ 
 
